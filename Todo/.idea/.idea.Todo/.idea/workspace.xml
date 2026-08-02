@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6176f964-d042-4e77-8b16-41b80b04d6ab" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/TodoApp.Todo.Domain/Class1.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TodoApp.Todo.Domain/TodoApp.Todo.Domain.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/TodoApp.Todo.Domain/TodoApp.Todo.Domain.csproj" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="7" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/TodoApp.Todo.Domain/Common/Enums/ErrorType.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/TodoApp.Todo.Domain/Common/Error.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/TodoApp.Todo.Domain/Common/Result.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/TodoApp.Todo.Domain/Entities/Log.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/TodoApp.Todo.Domain/Entities/Product.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/TodoApp.Todo.Domain/Entities/SalesList.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/TodoApp.Todo.Domain/ValueObjects/Email.cs" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.592990959663167E-141" />
+      <entry key="MS500" value="1.0563168757972412E-28" />
+      <entry key="S2" value="1.6513919505046988E-7" />
+      <entry key="S5" value="0.0029980039765809766" />
+      <entry key="S10" value="0.08833228868208705" />
+      <entry key="S30" value="1.0421077367448288" />
+      <entry key="S60" value="2.3604666307953672" />
+      <entry key="M2" value="6.125636984311728" />
+      <entry key="M5" value="22.14829879286999" />
+      <entry key="M10" value="46.91334600082698" />
+      <entry key="M15" value="68.07300084811006" />
+      <entry key="M30" value="133.33961345655393" />
+      <entry key="H1" value="256.3621087288663" />
+      <entry key="H2" value="405.51926949412274" />
+      <entry key="H4" value="528.779789344278" />
+      <entry key="D1" value="671.7177035983846" />
+      <entry key="W1" value="700.9703615895322" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000000068019" />
+      <entry key="S2" value="1.005124410844875" />
+      <entry key="S5" value="1.2314946891986178" />
+      <entry key="S10" value="1.9070560000483316" />
+      <entry key="S30" value="3.415196058227772" />
+      <entry key="S60" value="4.3047147007759925" />
+      <entry key="M2" value="5.769354204377833" />
+      <entry key="M5" value="10.873953031195155" />
+      <entry key="M10" value="18.36367918674463" />
+      <entry key="M15" value="24.282830446413087" />
+      <entry key="M30" value="38.807865649393904" />
+      <entry key="H1" value="61.76761192628969" />
+      <entry key="H2" value="88.5265037347131" />
+      <entry key="H4" value="110.70010740620218" />
+      <entry key="D1" value="136.70747311297072" />
+      <entry key="W1" value="142.07543015208327" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0027430563979257755" />
+      <entry key="MS500" value="0.3073597168364028" />
+      <entry key="S2" value="0.7482922012424085" />
+      <entry key="S5" value="1.0920773323673274" />
+      <entry key="S10" value="1.868315999207586" />
+      <entry key="S30" value="4.364329736405979" />
+      <entry key="S60" value="6.589811514618723" />
+      <entry key="M2" value="11.8111446288824" />
+      <entry key="M5" value="32.92564420690866" />
+      <entry key="M10" value="65.18531679481745" />
+      <entry key="M15" value="92.27176746142823" />
+      <entry key="M30" value="172.07609163043136" />
+      <entry key="H1" value="318.0707201159767" />
+      <entry key="H2" value="494.00318409940655" />
+      <entry key="H4" value="639.4533639876194" />
+      <entry key="D1" value="808.4197591676445" />
+      <entry key="W1" value="843.0449889275883" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3H2K1nlkERDS4k2iWJYV96pi2yV" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.keymap",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6176f964-d042-4e77-8b16-41b80b04d6ab" name="Changes" comment="" />
+      <created>1785060511974</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785060511974</updated>
+      <workItem from="1785060514280" duration="11000" />
+      <workItem from="1785060545788" duration="33000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
